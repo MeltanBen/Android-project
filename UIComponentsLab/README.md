@@ -28,10 +28,7 @@
 
 #### 1. 实现思路
 
-- 使用 `ListView` 配合 `SimpleAdapter` 展示动物列表，每项包含名称和图片
-- 自定义列表项布局，左侧为名称、右侧为图片
-- 点击列表项时用 `Toast` 显示选中项信息
-- 单击列表项后发送一条通知，通知图标为应用图标，Title 为列表项内容，内容自拟
+主布局放置 `ListView`，列表项采用横向 `LinearLayout`（左字右图）。通过 `SimpleAdapter` 将数据源绑定到对应控件。添加 `setOnItemClickListener`，点击时弹出 `Toast`，并创建 `NotificationChannel` 发送通知。为防止错位，用变量记录上次点击位置并重置背景色
 
 #### 2. 效果
 
@@ -44,9 +41,7 @@
 
 #### 1. 实现思路
 
-- 新建自定义布局，包含标题栏 "ANDROID APP"、Username 和 Password 两个输入框
-- 调用 `AlertDialog.Builder` 的 `setView()` 将布局添加到对话框中
-- 设置 Sign in 和 Cancel 两个按钮，分别对应确认和取消操作
+新建 `dialog_login.xml`，顶部放置黄色背景标题，下方放置两个输入框。在主界面点击按钮时，利用 `LayoutInflater` 将 XML 转为 `View`，调用 `AlertDialog.Builder.setView()` 将布局塞入，并配置 Cancel 和 Sign in 按钮。
 
 #### 2. 效果
 
@@ -59,10 +54,7 @@
 
 #### 1. 实现思路
 
-- 在 `res/menu/` 下用 XML 定义菜单
-- 字体大小子菜单包含小、中、大三个选项，分别对应 10 号、16 号、20 号字，点击后设置测试文本字号
-- 普通菜单项点击后弹出 Toast 提示
-- 字体颜色子菜单包含红色和黑色两个选项，点击后设置测试文本颜色
+在 `res/menu/` 下编写菜单 XML，通过嵌套 `<menu>` 实现子菜单。在 Activity 中重写 `onCreateOptionsMenu` 加载菜单并 `return true`；重写 `onOptionsItemSelected` 监听点击，实现字号调整、颜色调整以及普通项的 Toast 提示。
 
 #### 2. 效果
 
@@ -75,8 +67,7 @@
 
 #### 1. 实现思路
 
-- 使用 `ListView` 展示列表项，每项包含图标和名称
-- 长按列表项进入 ActionMode，标题栏显示选中数量和删除图标
+调用 `listView.setChoiceMode(ListView.CHOICE_MODE_MULTIPLE_MODAL)` 开启多选模式。实现 `MultiChoiceModeListener`，在 `onItemCheckedStateChanged` 中动态更新顶部标题，并通过重写 Adapter 的 `getView` 实现选中变色。通过倒序遍历和 `listView.post` 避免删除时越界和退出死循环
 
 #### 2. 效果
 
@@ -88,10 +79,7 @@
 
 #### 1. 实现思路
 
-- 沿用实验 1 的动物图片资源，列表项包含图片和名称
-- 使用 `RecyclerView` 配合 `Adapter` 与 `ViewHolder` 展示数据
-- 单击列表项显示名称，并向列表增加一条记录，列表立即更新
-- 验证实际效果：滚动正常、点击对象正确、更新后无错位
+配置 `LinearLayoutManager`，编写自定义 `AnimalAdapter` 继承 `RecyclerView.Adapter`。重写 `onCreateViewHolder` 加载布局，`onBindViewHolder` 绑定数据并利用 `getBindingAdapterPosition` 设置点击防错位。新增数据时调用 `notifyItemInserted` 实现局部刷新
 
 #### 2. 效果
 
