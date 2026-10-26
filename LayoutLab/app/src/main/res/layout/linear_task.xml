@@ -16,6 +16,7 @@
             android:text="@string/one1"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -27,6 +28,7 @@
             android:text="@string/one2"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -38,6 +40,7 @@
             android:text="@string/one3"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -49,6 +52,7 @@
             android:text="@string/one4"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -68,6 +72,7 @@
             android:text="@string/two1"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -79,6 +84,7 @@
             android:text="@string/two2"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -90,6 +96,7 @@
             android:text="@string/two3"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -101,6 +108,7 @@
             android:text="@string/two4"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -120,6 +128,7 @@
             android:text="@string/three1"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -131,6 +140,7 @@
             android:text="@string/three2"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -142,6 +152,7 @@
             android:text="@string/three3"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -153,6 +164,7 @@
             android:text="@string/three4"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -171,6 +183,7 @@
             android:text="@string/four1"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -182,6 +195,7 @@
             android:text="@string/four2"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -193,6 +207,7 @@
             android:text="@string/four3"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
@@ -204,6 +219,7 @@
             android:text="@string/four4"
             android:textSize="15sp"
             android:gravity="center"
+            android:textColor="@color/white"
             android:background="@drawable/border"
             android:layout_margin="2dp">
 
