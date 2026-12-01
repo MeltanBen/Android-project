@@ -48,6 +48,12 @@
 
 运行展示：
 
+<img width="594" height="200" alt="image" src="https://github.com/user-attachments/assets/a86063ee-f719-4225-a6ac-e4addc243649" />
+
+<img width="614" height="582" alt="屏幕截图 2026-12-01 095120" src="https://github.com/user-attachments/assets/61a0e3a5-0505-420b-82bb-9b6a2de243f5" />
+
+
+
 ---
 
 ### 实验二：使用隐式 Intent 调用系统应用
@@ -102,6 +108,8 @@
 
 
 运行展示：
+
+<img width="628" height="666" alt="image" src="https://github.com/user-attachments/assets/201b3e59-96ec-4cdb-aa75-2b7a23d15feb" />
 
 
 ---
